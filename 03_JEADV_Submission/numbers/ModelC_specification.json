@@ -1,0 +1,298 @@
+[
+ {
+  "pair": "Pemphigus",
+  "n": 2821,
+  "intercept": 3.2117539977783025,
+  "coefficients": {
+   "age_spline_1": 0.288178903304755,
+   "age_spline_2": -0.6226528066358507,
+   "age_spline_3": -0.236416629236219,
+   "age_spline_4": 0.25896738216913107,
+   "age_spline_5": 0.33859106596636607,
+   "male_sex": 0.017185328247124848,
+   "log1p_Eosinophil, absolute": 1.305256939166683,
+   "log1p_WBC": 0.44584477604163136,
+   "log1p_Neutrophil, absolute": -0.16668344448259453,
+   "log1p_Lymphocyte, absolute": -0.4470557689825965,
+   "log1p_Platelet": -0.11322899579497463
+  },
+  "age_spline": {
+   "degree": 3,
+   "knot_vector": [
+    -225.0,
+    -150.0,
+    -75.0,
+    0.0,
+    75.0,
+    85.5,
+    110.0,
+    134.5,
+    159.0,
+    183.5
+   ],
+   "extrapolation": "linear",
+   "knots": "boundary knots fixed at 0 and 110 years; interior knots at the tertiles of age rounded to 0.1 year",
+   "basis_mean": [
+    0.001518048923065238,
+    0.030314684412285162,
+    0.29485852283010044,
+    0.6088076553382867,
+    0.06281197145881741
+   ],
+   "basis_sd": [
+    0.007831981199564065,
+    0.07256550743462005,
+    0.19752473701316592,
+    0.20170280244956354,
+    0.09979335023698224
+   ]
+  },
+  "counts": {
+   "transform": "log(1 + x), x in 10^9/L",
+   "impute_median_log1p": {
+    "Eosinophil, absolute": 0.49895471389739854,
+    "WBC": 2.3135250330323798,
+    "Neutrophil, absolute": 1.937301774518713,
+    "Lymphocyte, absolute": 0.8020015854720274,
+    "Platelet": 5.602118820879701
+   },
+   "mean_log1p": {
+    "Eosinophil, absolute": 0.6044392711834802,
+    "WBC": 2.321205529855635,
+    "Neutrophil, absolute": 1.956909859923633,
+    "Lymphocyte, absolute": 0.8166048064661314,
+    "Platelet": 5.593301221673742
+   },
+   "sd_log1p": {
+    "Eosinophil, absolute": 0.48931266617316455,
+    "WBC": 0.31474165307298024,
+    "Neutrophil, absolute": 0.35149182562836334,
+    "Lymphocyte, absolute": 0.24807511841619528,
+    "Platelet": 0.3680238498985129
+   }
+  },
+  "note": "linear predictor = intercept + sum(coef * standardised input); probability of BP = 1/(1+exp(-lp))"
+ },
+ {
+  "pair": "Eczema",
+  "n": 2756,
+  "intercept": 2.9993292216011427,
+  "coefficients": {
+   "age_spline_1": 0.14465767118926817,
+   "age_spline_2": -0.710299196779485,
+   "age_spline_3": 0.045432271005177466,
+   "age_spline_4": 0.029339950363833602,
+   "age_spline_5": 0.3715963077930087,
+   "male_sex": -0.44608837467318296,
+   "log1p_Eosinophil, absolute": 0.08957383592040892,
+   "log1p_WBC": 0.254075578142006,
+   "log1p_Neutrophil, absolute": 0.11117329057525173,
+   "log1p_Lymphocyte, absolute": -0.16916378691067468,
+   "log1p_Platelet": 0.033675154535493086
+  },
+  "age_spline": {
+   "degree": 3,
+   "knot_vector": [
+    -228.0,
+    -152.0,
+    -76.0,
+    0.0,
+    76.0,
+    85.8,
+    110.0,
+    134.2,
+    158.4,
+    182.6
+   ],
+   "extrapolation": "linear",
+   "knots": "boundary knots fixed at 0 and 110 years; interior knots at the tertiles of age rounded to 0.1 year",
+   "basis_mean": [
+    0.0020270669574698552,
+    0.030217503230656282,
+    0.2884842151940936,
+    0.6178393272954399,
+    0.05978536933525382
+   ],
+   "basis_sd": [
+    0.011188133504236943,
+    0.07982399417432934,
+    0.1907603837863791,
+    0.19980229559163257,
+    0.09694162501872469
+   ]
+  },
+  "counts": {
+   "transform": "log(1 + x), x in 10^9/L",
+   "impute_median_log1p": {
+    "Eosinophil, absolute": 0.5306282510621704,
+    "WBC": 2.3145136638593193,
+    "Neutrophil, absolute": 1.9315214116032138,
+    "Lymphocyte, absolute": 0.7884573603642702,
+    "Platelet": 5.5909869805108565
+   },
+   "mean_log1p": {
+    "Eosinophil, absolute": 0.636383530878423,
+    "WBC": 2.3227254766215055,
+    "Neutrophil, absolute": 1.9503147940577528,
+    "Lymphocyte, absolute": 0.8121638292915792,
+    "Platelet": 5.586634735757141
+   },
+   "sd_log1p": {
+    "Eosinophil, absolute": 0.489344451830981,
+    "WBC": 0.3192862992373046,
+    "Neutrophil, absolute": 0.3545598511172901,
+    "Lymphocyte, absolute": 0.2478552653222198,
+    "Platelet": 0.36066708368526346
+   }
+  },
+  "note": "linear predictor = intercept + sum(coef * standardised input); probability of BP = 1/(1+exp(-lp))"
+ },
+ {
+  "pair": "Urticaria",
+  "n": 2744,
+  "intercept": 3.970393241109085,
+  "coefficients": {
+   "age_spline_1": 0.07871925671508401,
+   "age_spline_2": -0.6365727165304782,
+   "age_spline_3": -0.48005058945750007,
+   "age_spline_4": 0.35654420869251424,
+   "age_spline_5": 0.6918620959599024,
+   "male_sex": 0.8760689848215577,
+   "log1p_Eosinophil, absolute": 1.528183222126314,
+   "log1p_WBC": -0.010661302875974108,
+   "log1p_Neutrophil, absolute": 0.06196174765050017,
+   "log1p_Lymphocyte, absolute": -0.14292463375377384,
+   "log1p_Platelet": 0.2644386400466794
+  },
+  "age_spline": {
+   "degree": 3,
+   "knot_vector": [
+    -225.0,
+    -150.0,
+    -75.0,
+    0.0,
+    75.0,
+    85.5,
+    110.0,
+    134.5,
+    159.0,
+    183.5
+   ],
+   "extrapolation": "linear",
+   "knots": "boundary knots fixed at 0 and 110 years; interior knots at the tertiles of age rounded to 0.1 year",
+   "basis_mean": [
+    0.0022600450153009237,
+    0.034506490859832234,
+    0.29270761405555223,
+    0.6054354799720407,
+    0.06337734248813122
+   ],
+   "basis_sd": [
+    0.011592865851058782,
+    0.08497732598813053,
+    0.196606259735342,
+    0.20919911973179298,
+    0.1002509489951825
+   ]
+  },
+  "counts": {
+   "transform": "log(1 + x), x in 10^9/L",
+   "impute_median_log1p": {
+    "Eosinophil, absolute": 0.519091323920823,
+    "WBC": 2.315007491059956,
+    "Neutrophil, absolute": 1.937301774518713,
+    "Lymphocyte, absolute": 0.7884573603642702,
+    "Platelet": 5.5909869805108565
+   },
+   "mean_log1p": {
+    "Eosinophil, absolute": 0.6110417037591034,
+    "WBC": 2.323517631290412,
+    "Neutrophil, absolute": 1.958222835164147,
+    "Lymphocyte, absolute": 0.810788001441174,
+    "Platelet": 5.583156347188766
+   },
+   "sd_log1p": {
+    "Eosinophil, absolute": 0.4939154285641183,
+    "WBC": 0.31831400413132044,
+    "Neutrophil, absolute": 0.3598312749719112,
+    "Lymphocyte, absolute": 0.24842248230599911,
+    "Platelet": 0.3572052679590373
+   }
+  },
+  "note": "linear predictor = intercept + sum(coef * standardised input); probability of BP = 1/(1+exp(-lp))"
+ },
+ {
+  "pair": "Prurigo",
+  "n": 2593,
+  "intercept": 4.561824794424651,
+  "coefficients": {
+   "age_spline_1": 0.0552272866659379,
+   "age_spline_2": -0.35059499801668587,
+   "age_spline_3": -0.37349640671237877,
+   "age_spline_4": 0.27277951324357275,
+   "age_spline_5": 0.4037262943264914,
+   "male_sex": -0.17142279995817727,
+   "log1p_Eosinophil, absolute": 0.5206526593865571,
+   "log1p_WBC": -0.12756214243026606,
+   "log1p_Neutrophil, absolute": 0.3241898605789321,
+   "log1p_Lymphocyte, absolute": 0.06485134042902703,
+   "log1p_Platelet": 0.018210388845993606
+  },
+  "age_spline": {
+   "degree": 3,
+   "knot_vector": [
+    -229.5,
+    -153.0,
+    -76.5,
+    0.0,
+    76.5,
+    86.0,
+    110.0,
+    134.0,
+    158.0,
+    182.0
+   ],
+   "extrapolation": "linear",
+   "knots": "boundary knots fixed at 0 and 110 years; interior knots at the tertiles of age rounded to 0.1 year",
+   "basis_mean": [
+    0.0011496466454582047,
+    0.02433150370421509,
+    0.2865090797684143,
+    0.6271399593473905,
+    0.05919970929703189
+   ],
+   "basis_sd": [
+    0.007380354790718163,
+    0.06203876124693992,
+    0.18988733520125478,
+    0.18832220005202668,
+    0.09674828694559129
+   ]
+  },
+  "counts": {
+   "transform": "log(1 + x), x in 10^9/L",
+   "impute_median_log1p": {
+    "Eosinophil, absolute": 0.5306282510621704,
+    "WBC": 2.322387720290225,
+    "Neutrophil, absolute": 1.937301774518713,
+    "Lymphocyte, absolute": 0.7884573603642702,
+    "Platelet": 5.594711379601839
+   },
+   "mean_log1p": {
+    "Eosinophil, absolute": 0.6387112571112015,
+    "WBC": 2.329623433031067,
+    "Neutrophil, absolute": 1.95983135446494,
+    "Lymphocyte, absolute": 0.8080861819553071,
+    "Platelet": 5.590512196687865
+   },
+   "sd_log1p": {
+    "Eosinophil, absolute": 0.4953446163059467,
+    "WBC": 0.31530794010227114,
+    "Neutrophil, absolute": 0.3497643169260628,
+    "Lymphocyte, absolute": 0.24333694182348098,
+    "Platelet": 0.3518882977893542
+   }
+  },
+  "note": "linear predictor = intercept + sum(coef * standardised input); probability of BP = 1/(1+exp(-lp))"
+ }
+]

@@ -1,0 +1,17 @@
+﻿pair,age,outcome,n
+Pemphigus,<65,comparator,167
+Pemphigus,>=65,comparator,128
+Pemphigus,<65,BP,301
+Pemphigus,>=65,BP,2225
+Eczema,<65,comparator,99
+Eczema,>=65,comparator,131
+Eczema,<65,BP,301
+Eczema,>=65,BP,2225
+Urticaria,<65,comparator,164
+Urticaria,>=65,comparator,54
+Urticaria,<65,BP,301
+Urticaria,>=65,BP,2225
+Prurigo,<65,comparator,36
+Prurigo,>=65,comparator,31
+Prurigo,<65,BP,301
+Prurigo,>=65,BP,2225

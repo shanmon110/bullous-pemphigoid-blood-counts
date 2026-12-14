@@ -1,0 +1,33 @@
+{
+  "experiment": "BP_M19_LOCO_SimpleLR_20261214",
+  "data_sha256": "09e0410f8bafd68e09524e77ad821bb5f72bb7fa4d0169c95b30178d9dc1ff21",
+  "started": "2026-12-14 23:58:39",
+  "finished": "2026-12-15 00:01:18",
+  "models": {
+    "A": "age spline + sex",
+    "B": "A + log1p eosinophil",
+    "C": "A + log1p five routine counts",
+    "D": "A + 64 availability indicators"
+  },
+  "lr": {
+    "C": 1.0,
+    "penalty": "l2",
+    "solver": "lbfgs",
+    "max_iter": 10000,
+    "class_weight": null
+  },
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 42,
+    "strata": "heldout HA x outcome"
+  },
+  "source_sha256": {
+    "benchmark.py": "1d10cc3ef5c284858cf091bf1f11069f3e9e9f0dd27442cb38841e880b237808",
+    "m19.py": "2e8337b66fffbf54c0e1341890e81c11ba6768d4975a5ef9ea9ca4410da6c481",
+    "telemetry.py": "746e662ff7d24a30d1dd7f8000819acbfbfcdac03274ae818246ac8bab6e7ffd",
+    "engine.py": "50a72db5de05e316cadb2e140b0aa9d5cd83bf1ca8d0b562d94452acd707cc95",
+    "common.py": "6e004e9684dec242f00d9eafe26066b8162fafe1a633688784d453c3a1845915",
+    "settings.py": "6030b2ca063b2103e8cf0ce4f47a7050830d7efd748669bf8900ef0e6fe36bd6",
+    "preparation.py": "c64b9d20dc136966cac83a715f76399dac34ddb15101586ea61983ca80103796"
+  }
+}

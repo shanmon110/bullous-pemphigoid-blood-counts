@@ -1,0 +1,49 @@
+﻿population,pair,model,test,n,OR_per_SD_log1p,SD_log1p,median_value,direction
+closest,Pemphigus,B,"Eosinophil, absolute",2821,3.481358645433444,0.48931266617316455,0.6469987856704692,higher favours BP
+closest,Pemphigus,C,"Eosinophil, absolute",2821,3.691532883622205,0.48931266617316455,0.6469987856704692,higher favours BP
+closest,Pemphigus,C,WBC,2821,1.5610033260539784,0.31474165307298024,9.109999999999998,higher favours BP
+closest,Pemphigus,C,"Neutrophil, absolute",2821,0.8469253159825941,0.35149182562836334,5.9399999999999995,higher favours comparator
+closest,Pemphigus,C,"Lymphocyte, absolute",2821,0.6395545944320931,0.24807511841619528,1.23,higher favours comparator
+closest,Pemphigus,C,Platelet,2821,0.8929227418318719,0.3680238498985129,270.00000000000006,higher favours comparator
+closest,Eczema,B,"Eosinophil, absolute",2756,1.178531758888525,0.489344451830981,0.7,higher favours BP
+closest,Eczema,C,"Eosinophil, absolute",2756,1.0932247724163466,0.489344451830981,0.7,higher favours BP
+closest,Eczema,C,WBC,2756,1.2904627660544816,0.3192862992373046,9.12,higher favours BP
+closest,Eczema,C,"Neutrophil, absolute",2756,1.1168082213236612,0.3545598511172901,5.9,higher favours BP
+closest,Eczema,C,"Lymphocyte, absolute",2756,0.8439045707152751,0.2478552653222198,1.2,higher favours comparator
+closest,Eczema,C,Platelet,2756,1.0346053293380983,0.36066708368526346,266.99999999999994,higher favours BP
+closest,Urticaria,B,"Eosinophil, absolute",2744,4.310106598236476,0.4939154285641183,0.680499925617374,higher favours BP
+closest,Urticaria,C,"Eosinophil, absolute",2744,4.611641490945502,0.4939154285641183,0.680499925617374,higher favours BP
+closest,Urticaria,C,WBC,2744,0.9905206343500295,0.31831400413132044,9.124998765432025,higher favours comparator
+closest,Urticaria,C,"Neutrophil, absolute",2744,1.062164734823207,0.3598312749719112,5.9399999999999995,higher favours BP
+closest,Urticaria,C,"Lymphocyte, absolute",2744,0.8679014387611121,0.24842248230599911,1.2,higher favours comparator
+closest,Urticaria,C,Platelet,2744,1.3006725203587737,0.3572052679590373,266.99999999999994,higher favours BP
+closest,Prurigo,B,"Eosinophil, absolute",2593,1.6176118594312872,0.4953446163059467,0.7,higher favours BP
+closest,Prurigo,C,"Eosinophil, absolute",2593,1.6858509418419367,0.4953446163059467,0.7,higher favours BP
+closest,Prurigo,C,WBC,2593,0.879758647659853,0.31530794010227114,9.199999999999998,higher favours comparator
+closest,Prurigo,C,"Neutrophil, absolute",2593,1.3855309894914023,0.3497643169260628,5.9399999999999995,higher favours BP
+closest,Prurigo,C,"Lymphocyte, absolute",2593,1.0670449494135856,0.24333694182348098,1.2,higher favours BP
+closest,Prurigo,C,Platelet,2593,1.0182184153034874,0.3518882977893542,268.0,higher favours BP
+strict,Pemphigus,B,"Eosinophil, absolute",1791,3.456372362180154,0.4447528405450202,0.7,higher favours BP
+strict,Pemphigus,C,"Eosinophil, absolute",1791,3.44300437099067,0.4447528405450202,0.7,higher favours BP
+strict,Pemphigus,C,WBC,1791,1.7747125476528274,0.284613391585944,8.99,higher favours BP
+strict,Pemphigus,C,"Neutrophil, absolute",1791,0.8646727014225314,0.31010979610466194,5.72,higher favours comparator
+strict,Pemphigus,C,"Lymphocyte, absolute",1791,0.6481743328635334,0.227885393445431,1.3,higher favours comparator
+strict,Pemphigus,C,Platelet,1791,0.7505348955306635,0.3307228186453262,266.99999999999994,higher favours comparator
+strict,Eczema,B,"Eosinophil, absolute",1750,1.2785809100787153,0.44443490814894476,0.8,higher favours BP
+strict,Eczema,C,"Eosinophil, absolute",1750,1.14296400554387,0.44443490814894476,0.8,higher favours BP
+strict,Eczema,C,WBC,1750,1.3640666601786187,0.2835694648077413,8.929999999999998,higher favours BP
+strict,Eczema,C,"Neutrophil, absolute",1750,1.1297842284987063,0.31485991645994055,5.700000000000001,higher favours BP
+strict,Eczema,C,"Lymphocyte, absolute",1750,0.864294400284191,0.2293331363759501,1.3,higher favours comparator
+strict,Eczema,C,Platelet,1750,1.0921964439663574,0.3320520759682497,263.99999999999994,higher favours BP
+strict,Urticaria,B,"Eosinophil, absolute",1727,4.320407725505718,0.44959088798360936,0.7,higher favours BP
+strict,Urticaria,C,"Eosinophil, absolute",1727,4.052386329835693,0.44959088798360936,0.7,higher favours BP
+strict,Urticaria,C,WBC,1727,1.3091128763542914,0.2835498019748952,8.980000000000002,higher favours BP
+strict,Urticaria,C,"Neutrophil, absolute",1727,0.8728748812438485,0.31344557521099287,5.76,higher favours comparator
+strict,Urticaria,C,"Lymphocyte, absolute",1727,0.8953284276683776,0.23030994226444212,1.3,higher favours comparator
+strict,Urticaria,C,Platelet,1727,1.2794864763926304,0.3196771573507816,263.99999999999994,higher favours BP
+strict,Prurigo,B,"Eosinophil, absolute",1652,2.1286621385478717,0.4488837376690202,0.8,higher favours BP
+strict,Prurigo,C,"Eosinophil, absolute",1652,2.1070694042928766,0.4488837376690202,0.8,higher favours BP
+strict,Prurigo,C,WBC,1652,1.0439569274753135,0.2820654554153248,9.009995004993756,higher favours BP
+strict,Prurigo,C,"Neutrophil, absolute",1652,1.1259125876543072,0.308095593737667,5.7700000000000005,higher favours BP
+strict,Prurigo,C,"Lymphocyte, absolute",1652,1.062567334064427,0.22535642274081744,1.3,higher favours BP
+strict,Prurigo,C,Platelet,1652,0.9723449581449378,0.3202183503233377,266.00000000000006,higher favours comparator

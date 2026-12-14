@@ -1,0 +1,6 @@
+﻿group,disease,source_group_n,exclude_cross_source,exclude_missing_index,exclude_demographic_conflict,exclude_outside_2000_2024,mother_cohort_n,basic_covariates_n,ha_primary_known_n,ha_primary_unknown_n,ha_index_facility_linked_n,ha_source_provided_n,ha_index_not_confirmed_n,Closest_any70_n,Closest_traditional_any_n,Closest_ML_structural_n,Closest_ML_HA_primary_n,Closest_joint_five_n,Closest_traditional_plus_sodium_complete_n,Strict_any70_n,Strict_traditional_any_n,Strict_ML_structural_n,Strict_ML_HA_primary_n,Strict_joint_five_n,Strict_traditional_plus_sodium_complete_n
+BP,大疱性类天疱疮,2555,5,0,0,0,2550,2550,2550,0,0,2550,2550,2544,2526,2526,2526,1950,2316,2271,1616,1616,1616,935,1089
+Pemphigus,天疱疮,298,0,0,0,0,298,298,298,0,0,298,298,297,295,295,295,223,279,251,175,175,175,101,122
+Eczema,湿疹,691,3,0,0,65,623,623,280,343,280,0,343,308,286,286,230,142,234,253,173,173,134,71,115
+Urticaria,荨麻疹,366,0,0,0,35,331,331,242,89,242,0,89,256,239,239,218,101,189,211,128,128,111,50,84
+Prurigo,痒疹,673,3,0,0,106,564,564,110,454,110,0,454,131,116,116,67,55,86,85,66,66,36,27,46

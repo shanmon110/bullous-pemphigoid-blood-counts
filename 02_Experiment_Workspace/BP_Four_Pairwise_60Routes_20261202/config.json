@@ -1,0 +1,369 @@
+{
+  "experiment": "BP_Four_Pairwise_60Routes_20261202",
+  "task": "four_separate_binary_tasks",
+  "classifiers": [
+    "LR",
+    "RF",
+    "SVM",
+    "KNN",
+    "GNB",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost",
+    "AdaBoost",
+    "DART"
+  ],
+  "selectors": [
+    "Full",
+    "L1",
+    "mRMR",
+    "RFECV",
+    "TreeSHAP",
+    "L1GRFECV"
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "valid_configuration_budget": 30,
+  "max_attempts": 90,
+  "finite_spaces_exhausted": true,
+  "workers": 2,
+  "threads_per_fit": 1,
+  "selection": "validation maximum balanced accuracy then AUROC then fewer blood features",
+  "threshold": "validation maxYoudenJ; exact ties minimum recall gap then closest0.5 then lower threshold",
+  "missing_flags": false,
+  "missing_values": "training fitted median or iterative imputation; native NaN candidate for compatible tree classifiers",
+  "no_resampling": true,
+  "HA_test": false,
+  "temperature_calibration": false,
+  "clinical": "age spline5 plus sex plus year mandatory",
+  "qualification": "within actual training subset, total coverage>=10%, each binary class>=20 observations, >=5 total distinct and >=2 per class",
+  "parameter_spaces": {
+    "LR": {
+      "C": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ],
+      "penalty": [
+        "l1",
+        "l2",
+        "elasticnet"
+      ],
+      "l1_ratio": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "RF": {
+      "n_estimators": [
+        300,
+        500
+      ],
+      "max_depth": [
+        null,
+        3,
+        5,
+        8,
+        12
+      ],
+      "min_samples_leaf": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "max_features": [
+        "sqrt",
+        0.5,
+        1.0
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "SVM": {
+      "C": [
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ],
+      "gamma": [
+        "scale",
+        0.001,
+        0.01,
+        0.1
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "KNN": {
+      "n_neighbors": [
+        5,
+        10,
+        15,
+        25,
+        40,
+        60
+      ],
+      "weights": [
+        "uniform",
+        "distance"
+      ],
+      "p": [
+        1,
+        2
+      ]
+    },
+    "GNB": {
+      "var_smoothing": [
+        1e-12,
+        1e-11,
+        1e-10,
+        1e-09,
+        1e-08,
+        1e-07,
+        1e-06
+      ]
+    },
+    "XGBoost": {
+      "n_estimators": [
+        150,
+        300,
+        600
+      ],
+      "max_depth": [
+        2,
+        3,
+        5
+      ],
+      "learning_rate": [
+        0.02,
+        0.05,
+        0.1
+      ],
+      "min_child_weight": [
+        1,
+        5,
+        10
+      ],
+      "subsample": [
+        0.7,
+        0.8,
+        1.0
+      ],
+      "colsample_bytree": [
+        0.7,
+        0.8,
+        1.0
+      ],
+      "reg_lambda": [
+        1.0,
+        5.0,
+        10.0
+      ],
+      "reg_alpha": [
+        0.0,
+        0.1,
+        1.0
+      ],
+      "balanced": [
+        false,
+        true
+      ]
+    },
+    "DART": {
+      "n_estimators": [
+        150,
+        300,
+        600
+      ],
+      "max_depth": [
+        2,
+        3,
+        5
+      ],
+      "learning_rate": [
+        0.02,
+        0.05,
+        0.1
+      ],
+      "min_child_weight": [
+        1,
+        5,
+        10
+      ],
+      "subsample": [
+        0.7,
+        0.8,
+        1.0
+      ],
+      "colsample_bytree": [
+        0.7,
+        0.8,
+        1.0
+      ],
+      "reg_lambda": [
+        1.0,
+        5.0,
+        10.0
+      ],
+      "reg_alpha": [
+        0.0,
+        0.1,
+        1.0
+      ],
+      "rate_drop": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "skip_drop": [
+        0.0,
+        0.25,
+        0.5
+      ],
+      "balanced": [
+        false,
+        true
+      ]
+    },
+    "LightGBM": {
+      "n_estimators": [
+        150,
+        300,
+        600
+      ],
+      "num_leaves": [
+        7,
+        15,
+        31
+      ],
+      "learning_rate": [
+        0.02,
+        0.05,
+        0.1
+      ],
+      "min_child_samples": [
+        10,
+        20,
+        40
+      ],
+      "colsample_bytree": [
+        0.7,
+        0.8,
+        1.0
+      ],
+      "reg_lambda": [
+        0.0,
+        1.0,
+        5.0
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "CatBoost": {
+      "iterations": [
+        150,
+        300,
+        600
+      ],
+      "depth": [
+        3,
+        5,
+        7
+      ],
+      "learning_rate": [
+        0.02,
+        0.05,
+        0.1
+      ],
+      "l2_leaf_reg": [
+        1.0,
+        3.0,
+        10.0
+      ],
+      "auto_class_weights": [
+        null,
+        "Balanced"
+      ]
+    },
+    "AdaBoost": {
+      "n_estimators": [
+        100,
+        300,
+        500
+      ],
+      "learning_rate": [
+        0.02,
+        0.05,
+        0.1,
+        0.5,
+        1.0
+      ],
+      "max_depth": [
+        1,
+        2,
+        3
+      ],
+      "balanced": [
+        false,
+        true
+      ]
+    }
+  },
+  "preprocessors": [
+    "median_standard",
+    "median_robust",
+    "iterative_standard",
+    "iterative_robust",
+    "native"
+  ],
+  "selector_guide": {
+    "n_estimators": 300,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "min_child_weight": 5,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "n_jobs": 1,
+    "tree_method": "hist",
+    "device": "cpu",
+    "base_score": 0.5,
+    "verbosity": 0
+  },
+  "data_sha256": "09e0410f8bafd68e09524e77ad821bb5f72bb7fa4d0169c95b30178d9dc1ff21",
+  "jobs_sha256": "eeef0d422b8f9cbcbc08d7e6cc5cfba0b1120b806ebbbe59523ef2a5937462d9",
+  "source_sha256": {
+    "run.py": "f1dd583f529925ca4fed0439bc4baeff3cac4d981d404761ecfa98474a2ff99a",
+    "benchmark.py": "766cc2c2949c1748034f354243fd28e6e21f7f7e01fe506cb9f8deedd19000a8",
+    "telemetry.py": "746e662ff7d24a30d1dd7f8000819acbfbfcdac03274ae818246ac8bab6e7ffd",
+    "dashboard.py": "8577a4ec8d598436d68d6f9270f88cd1f7799631dfebbc93ef9820e0ccc6a7ce",
+    "engine.py": "50a72db5de05e316cadb2e140b0aa9d5cd83bf1ca8d0b562d94452acd707cc95",
+    "export_run_records.py": "eaf9aadbe0f27fb518d5823fac26831a0e85f89371f23d2128619dd9cd31178a",
+    "common.py": "6e004e9684dec242f00d9eafe26066b8162fafe1a633688784d453c3a1845915",
+    "settings.py": "22f91df70921320a63a311839800c88cb3e62bd80c2cd0062cf9255ddd76f609",
+    "preparation.py": "c64b9d20dc136966cac83a715f76399dac34ddb15101586ea61983ca80103796",
+    "preflight.py": "b89e2f52055ba49f90d29b6a9367fa91b87a90667e88b37c5781479f0c87f8c5"
+  },
+  "detailed_telemetry_enabled_epoch": 1796207856.7028549
+}

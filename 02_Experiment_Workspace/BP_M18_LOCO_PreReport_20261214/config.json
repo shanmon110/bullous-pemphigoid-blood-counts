@@ -1,0 +1,37 @@
+{
+  "experiment": "BP_M18_LOCO_PreReport_20261214",
+  "data_sha256": "09e0410f8bafd68e09524e77ad821bb5f72bb7fa4d0169c95b30178d9dc1ff21",
+  "jobs_sha256": "a526e103de74cdb27b0af297e4a1e95cd8db9c45300e6fe7fd47025880afbfef",
+  "routes": {
+    "1": [
+      "RFECV",
+      "DART"
+    ],
+    "2": [
+      "TreeSHAP",
+      "CatBoost"
+    ],
+    "3": [
+      "RFECV",
+      "DART"
+    ],
+    "4": [
+      "L1",
+      "XGBoost"
+    ]
+  },
+  "population": "strict_eligible & known HA",
+  "laboratory": "strict_X (pre-report subset of closest values)",
+  "baseline": "M0LR",
+  "workers": 4,
+  "source_sha256": {
+    "benchmark.py": "1d10cc3ef5c284858cf091bf1f11069f3e9e9f0dd27442cb38841e880b237808",
+    "m18.py": "c4a688a1e4bdfc0481f1c4472503c2b7fecaf7acc3938f111bd3c0e7c0ff293d",
+    "telemetry.py": "746e662ff7d24a30d1dd7f8000819acbfbfcdac03274ae818246ac8bab6e7ffd",
+    "engine.py": "50a72db5de05e316cadb2e140b0aa9d5cd83bf1ca8d0b562d94452acd707cc95",
+    "common.py": "6e004e9684dec242f00d9eafe26066b8162fafe1a633688784d453c3a1845915",
+    "settings.py": "6030b2ca063b2103e8cf0ce4f47a7050830d7efd748669bf8900ef0e6fe36bd6",
+    "preparation.py": "c64b9d20dc136966cac83a715f76399dac34ddb15101586ea61983ca80103796"
+  },
+  "started": "2026-12-14 23:14:06"
+}

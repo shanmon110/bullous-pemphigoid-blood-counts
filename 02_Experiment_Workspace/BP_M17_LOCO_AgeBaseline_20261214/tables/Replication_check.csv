@@ -1,0 +1,8 @@
+﻿pair,HA,n,max_abs_prob_diff,threshold_equal,decisions_equal
+Prurigo,HKE,173,0.0,True,True
+Prurigo,HKW,226,0.0,True,True
+Prurigo,KCC,487,0.0,True,True
+Prurigo,KEC,420,0.0,True,True
+Prurigo,KWC,433,0.0,True,True
+Prurigo,NTE,591,0.0,True,True
+Prurigo,NTW,263,0.0,True,True

@@ -1,0 +1,17 @@
+﻿pair,metric,lower,upper,method
+Pemphigus,AUROC,0.8076921709140197,0.850691352308869,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Pemphigus,BP_recall,0.7854315122723674,0.8155285035629453,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Pemphigus,other_recall,0.6915254237288135,0.7898305084745763,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Pemphigus,balanced_accuracy,0.7450347403948092,0.7971086127997639,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Eczema,AUROC,0.658570949086027,0.7181039364522014,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Eczema,BP_recall,0.7197149643705463,0.7513954869358669,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Eczema,other_recall,0.6173913043478261,0.7304347826086957,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Eczema,balanced_accuracy,0.675070355261799,0.7349835192261351,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Urticaria,AUROC,0.9279481466146572,0.9540772752366218,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Urticaria,BP_recall,0.8812351543942993,0.9041963578780681,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Urticaria,other_recall,0.7614678899082569,0.8577981651376146,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Urticaria,balanced_accuracy,0.8264125117130466,0.8759345467686519,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Prurigo,AUROC,0.7321515935760626,0.8243699111331703,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Prurigo,BP_recall,0.7569180522565321,0.7893903404592241,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Prurigo,other_recall,0.5074626865671642,0.7313432835820896,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty
+Prurigo,balanced_accuracy,0.6448536710745559,0.7524590527174105,2000 patient bootstrap stratified by heldout HA and outcome; conditional on fitted models; not new-HA uncertainty

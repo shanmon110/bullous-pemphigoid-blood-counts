@@ -1,0 +1,14 @@
+# Never commit patient-level or intermediate data, caches or fitted models
+local_private/
+cache/
+models/
+qa/
+*.joblib
+*.pkl
+*.xlsx
+*.zip
+run.log
+run.lock
+__pycache__/
+*.pyc
+.DS_Store

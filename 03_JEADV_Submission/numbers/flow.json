@@ -1,0 +1,44 @@
+{
+ "mother": {
+  "BP": 2550,
+  "Pemphigus": 298,
+  "Eczema": 623,
+  "Urticaria": 331,
+  "Prurigo": 564
+ },
+ "included": {
+  "BP": 2526,
+  "Pemphigus": 295,
+  "Eczema": 286,
+  "Urticaria": 239,
+  "Prurigo": 116
+ },
+ "unknown_cluster": {
+  "BP": 0,
+  "Pemphigus": 0,
+  "Eczema": 56,
+  "Urticaria": 21,
+  "Prurigo": 49
+ },
+ "analysed": {
+  "BP": 2526,
+  "Pemphigus": 295,
+  "Eczema": 230,
+  "Urticaria": 218,
+  "Prurigo": 67
+ },
+ "pre_report_analysed": {
+  "BP": 1616,
+  "Pemphigus": 175,
+  "Eczema": 134,
+  "Urticaria": 111,
+  "Prurigo": 36
+ },
+ "adults_analysed": {
+  "BP": 2523,
+  "Pemphigus": 290,
+  "Eczema": 215,
+  "Urticaria": 206,
+  "Prurigo": 65
+ }
+}
