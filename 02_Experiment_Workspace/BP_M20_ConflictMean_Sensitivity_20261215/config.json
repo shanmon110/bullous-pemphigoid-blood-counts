@@ -1,0 +1,24 @@
+{
+ "experiment": "BP_M20_ConflictMean_Sensitivity_20261215",
+ "started": "2026-12-15 02:28:01",
+ "finished": "2026-12-15 02:30:11",
+ "rule": "comparator results conflicting on the nearest day replaced by their mean (all tests); different units left missing",
+ "reference_data_sha256": "09e0410f8bafd68e09524e77ad821bb5f72bb7fa4d0169c95b30178d9dc1ff21",
+ "models": "M19 models A-D, unchanged",
+ "contrasts": [
+  "C-A",
+  "D-A",
+  "B-A",
+  "C-B",
+  "C-Age",
+  "D-C"
+ ],
+ "bootstrap": {
+  "draws": 2000,
+  "seed": 42,
+  "strata": "heldout HA x outcome"
+ },
+ "source_sha256": {
+  "m20.py": "5009e6c0f927d335f58ba66ff5367d4b70300946bda6afc78db70793714bb613"
+ }
+}

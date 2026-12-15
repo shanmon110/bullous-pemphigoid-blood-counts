@@ -1,0 +1,19 @@
+{
+ "unit_conflicts_left_missing": 1,
+ "conflicts_filled": 854,
+ "conflicts_filled_five_counts": 174,
+ "analysed_main": {
+  "BP": 2526,
+  "Pemphigus": 295,
+  "Eczema": 230,
+  "Urticaria": 218,
+  "Prurigo": 67
+ },
+ "analysed_sensitivity": {
+  "BP": 2526,
+  "Pemphigus": 295,
+  "Eczema": 236,
+  "Urticaria": 225,
+  "Prurigo": 70
+ }
+}
